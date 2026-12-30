@@ -24,7 +24,7 @@ TWO_WAYS = [(re.compile(a), b) for a, b in [
     (r"\b(followed|paid|pay|Pay|and|divides|my) close\b", r"\1 Qclose"),
     (r"\b(the|like) refuse\b", r"\1 Qrefuse"), (r"\ba rebel\b", "a Qrebel"), (r"\bresist and rebel\b", "resist and Qrevolt"), (r"\brebel against\b", "Qrevolt against"),
     (r"\bbirth to wind\b", "birth to Qwind"), (r"\bdeliver close\b", "deliver Qshut"),
-    (r"\bpresent (?=yoursel)", "Qpresent "), (r"\b(the|its|your|their|our|His|all) produce\b", r"\1 Qproduce"),
+    (r"\bpresent (?=yoursel|with the bull)", "Qpresent "), (r"\bday, present\b", "day, Qpresent"), (r"\b(the|its|your|their|our|His|all) produce\b", r"\1 Qproduce"),
     (r"\bhumbly bow\b", "humbly Qbough"),
     (r"\b([Aa]lso|you) present (?=(a|half|an)\b)", r"\1 Qpresent "), (r"\b(to|may|not|will|but|we|and|thanksgiving,|Then|first|Israelites|them) present (?=\w)(?!with you in|age|time)", r"\1 Qpresent "),
 ]]
