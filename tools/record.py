@@ -20,9 +20,10 @@ TWO_WAYS = [(re.compile(a), b) for a, b in [
     (r"\b([Tt]heir) bows\b", r"\1 Qbeau"), (r"\bbows\b", "Qbows"),
     (r"\b(faulty|a|Your|His|his|my|the|quiver and|sword and|with|without a|from the bent) bow\b(?! stuck| down| before)(?<!from the bow)", r"\1 Qbow"),
     (r"(?<!\bA )\bsow\b", "Qsow"),
+    (r"\bclose (it up|their eyes)\b", r"Qshut \1"),
     (r"\b(followed|paid|pay|Pay|and|divides|my) close\b", r"\1 Qclose"),
     (r"\b(the|like) refuse\b", r"\1 Qrefuse"), (r"\ba rebel\b", "a Qrebel"), (r"\bresist and rebel\b", "resist and Qrevolt"),
-    (r"\bbirth to wind\b", "birth to Qwind"), (r"\bclose (it up|their eyes)\b", r"Qshut \1"), (r"\bdeliver close\b", "deliver Qshut"),
+    (r"\bbirth to wind\b", "birth to Qwind"), (r"\bdeliver close\b", "deliver Qshut"),
     (r"\b(to|may|not|will|but|we|and|thanksgiving,|Then|first|Israelites|them) present (?=\w)(?!with you in|age|time)", r"\1 Qpresent "),
 ]]
 
